@@ -1,0 +1,7 @@
+[submodule "third_party/echo-rl"]
+	path = third_party/echo-rl
+	url = https://github.com/beluticona/echo-rl.git
+	branch = hopper-endless
+[submodule "third_party/SkyRL"]
+	path = third_party/SkyRL
+	url = https://github.com/NovaSky-AI/SkyRL.git

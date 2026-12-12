@@ -1,0 +1,11 @@
+# Analysis (mi_terminal). The paper's runs used the vllm/vllm-openai:v0.19.1 image for these.
+torch
+transformers>=5.5
+numpy
+scikit-learn
+pandas
+pyarrow
+matplotlib
+huggingface_hub
+joblib
+pytest

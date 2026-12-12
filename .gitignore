@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.pydeps/
+.cache/
+.venv*/
+images/
+models/
+datasets/
+tmax-data/
+endless-tasks/
+runs/
+results/
+logs/
